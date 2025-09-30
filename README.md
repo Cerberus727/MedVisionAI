@@ -343,3 +343,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 **© 2025 MediCure-AI. All rights reserved.**
 
 For questions, support, or collaboration opportunities, please open an issue or contact the development team.
+#   M e d V i s i o n A I  
+ 
