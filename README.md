@@ -120,7 +120,7 @@ graph TD
 ### Step 1: Clone the Repository
 ```bash
 git clone https://github.com/kknani24/medicure-ai-.git
-cd medicure-ai-
+cd medvision
 ```
 
 ### Step 2: Create Virtual Environment
